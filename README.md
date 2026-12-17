@@ -191,6 +191,10 @@ Sample images in this repository (`ISIC_*.jpg`) come from that dataset via the I
 
 ---
 
-## Author
+## Team
 
-**Aryan Satam** · [GitHub](https://github.com/AryanSatam10) · Model weights on [Hugging Face](https://huggingface.co/aryan100ddede/DermaAI)
+- **Prasiddhi Agarwal**: [GitHub](https://github.com/PrasiddhiA)
+- **Aryan Satam**: [GitHub](https://github.com/AryanSatam10)
+
+· Model weights on [Hugging Face](https://huggingface.co/aryan100ddede/DermaAI)
+
